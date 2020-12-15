@@ -19,4 +19,7 @@ This would render as the following html:
 <button class="btn btn--warning" onClick="alert('clicked me')">Click Me!</button>
 ```
 
+# Included styling
+This component includes some very light styling to ensure the button creates a suitable sized tap target on mobile devices (44px height minimum)
+
   
