@@ -47,3 +47,5 @@ Which would render as the following (note the lack of header):
 ```
 # Included styling
 This component ships with a small amount of CSS to handle alignment and column based layout from the parent container (may review this later and move it to the container component)
+
+The component (somewhat controversially I'm sure) includes a wrapper around the main content. This allows the end user to easily style in some spacing between elements without having to use hacky elements widths or workarounds.
