@@ -45,5 +45,5 @@ Which would render as the following (note the lack of header):
   </div>
 </div>
 ```
-
-This component ships with a small amount of CSS to handle alignment and column based layout from the parent container (may review this later)
+# Included styling
+This component ships with a small amount of CSS to handle alignment and column based layout from the parent container (may review this later and move it to the container component)
