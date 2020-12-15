@@ -2,6 +2,6 @@
 
 ## Available components
 
-- [Button](button)
-- [Card](Card)
-- [Container](Container) 
+- [Button](Button-component)
+- [Card](Card-component)
+- [Container](Container-component)
